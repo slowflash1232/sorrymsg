@@ -15,7 +15,7 @@ gif.style.width = "400px";
   yesBtn.innerHTML = "Accha thik hai";
 
   yesBtn.addEventListener("click", () => {
-    question.innerHTML = "I love you babuu, I missed you sooo muchh please call kro na ab yrr pleaseeeeee";
+    question.innerHTML = "I love you babuu, I missed you sooo muchh please call kro na cab me baithne ke baad muujhe, and also share me live location please";
     gif.src = "images/love.gif";
     yesBtn.style.display = "none";
     noBtn.style.display = "none";
